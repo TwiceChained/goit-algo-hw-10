@@ -1,0 +1,19 @@
+# Virtual environments
+.venv/
+**/.venv/
+**/.virtualenvs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# User data
+addressbook.pkl
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
